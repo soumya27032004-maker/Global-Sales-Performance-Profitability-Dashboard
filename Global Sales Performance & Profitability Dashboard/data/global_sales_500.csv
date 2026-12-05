@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Region,Country,Product_Category,Product_Name,Sales,Profit,Quantity,Discount,Customer_Segment
+ORD-0001,2024-04-14,Asia Pacific,Australia,Technology,Headphones,731.5,275.77,5,0.05,Home Office
+ORD-0002,2024-08-26,Asia Pacific,Australia,Office Supplies,Binder,385,162.43,7,0,Consumer
+ORD-0003,2024-01-07,Europe,Germany,Office Supplies,Binder,1788.85,420.32,7,0.05,Corporate
+ORD-0004,2024-04-04,North America,Canada,Furniture,Chair,1225.5,385.74,3,0.05,Corporate
+ORD-0005,2024-05-07,North America,Canada,Office Supplies,Paper,2065,644.64,5,0,Home Office
+ORD-0006,2024-02-16,North America,United States,Office Supplies,Pens,662.4,31.98,6,0.2,Consumer
+ORD-0007,2025-01-08,Europe,Germany,Technology,Monitor,1713.6,303.3,7,0.1,Corporate
+ORD-0008,2025-09-15,Europe,United Kingdom,Office Supplies,Paper,1361.5,-86.38,5,0.3,Home Office
+ORD-0009,2025-10-17,Europe,United Kingdom,Technology,Headphones,1210.4,4.48,8,0.15,Consumer
+ORD-0010,2024-03-08,North America,United States,Technology,Headphones,804,265.04,4,0,Home Office
+ORD-0011,2024-09-28,North America,United States,Technology,Laptop,2509.2,479.24,8,0.15,Home Office
+ORD-0012,2024-05-21,North America,Canada,Office Supplies,Paper,1366.4,241.51,7,0.2,Consumer
+ORD-0013,2025-01-29,Asia Pacific,Japan,Technology,Headphones,537.6,-22.21,3,0.3,Corporate
+ORD-0014,2025-07-03,North America,Canada,Office Supplies,Binder,286.3,47.29,1,0.3,Corporate
+ORD-0015,2024-09-26,Asia Pacific,Australia,Furniture,Chair,1808.8,759.75,7,0.05,Home Office
+ORD-0016,2024-06-05,Asia Pacific,Japan,Office Supplies,Paper,1046.5,-48.87,5,0.3,Home Office
+ORD-0017,2025-01-06,Asia Pacific,Japan,Office Supplies,Paper,249.9,78.33,6,0.15,Consumer
+ORD-0018,2024-03-11,Europe,United Kingdom,Office Supplies,Paper,828,251.88,2,0,Consumer
+ORD-0019,2025-03-09,Latin America,Brazil,Office Supplies,Binder,837.0,82.09,3,0.1,Home Office
+ORD-0020,2025-03-24,Europe,United Kingdom,Office Supplies,Pens,1627.75,201.15,5,0.15,Consumer
+ORD-0021,2024-08-23,Europe,United Kingdom,Technology,Laptop,90.0,17.35,2,0.1,Consumer
+ORD-0022,2024-12-04,Asia Pacific,India,Office Supplies,Binder,70.3,9.5,1,0.05,Consumer
+ORD-0023,2025-08-07,North America,Canada,Office Supplies,Paper,2401.6,910.85,8,0.05,Corporate
+ORD-0024,2025-03-09,Latin America,Mexico,Technology,Monitor,754,241.8,2,0,Home Office
+ORD-0025,2024-04-21,Asia Pacific,India,Office Supplies,Paper,492,113.92,2,0,Consumer
+ORD-0026,2024-03-18,Latin America,Mexico,Technology,Headphones,1210.3,332.78,7,0.05,Consumer
+ORD-0027,2024-06-19,Asia Pacific,Japan,Office Supplies,Pens,425,83.04,1,0,Corporate
+ORD-0028,2025-02-03,Europe,France,Furniture,Desk,222.3,93.45,1,0.05,Corporate
+ORD-0029,2024-02-29,Latin America,Brazil,Office Supplies,Binder,1041.2,340.84,8,0.05,Corporate
+ORD-0030,2025-06-04,Asia Pacific,India,Technology,Laptop,1990.4,504.49,8,0.2,Consumer
+ORD-0031,2025-08-06,Asia Pacific,India,Office Supplies,Binder,343.4,7.08,4,0.15,Home Office
+ORD-0032,2025-06-19,Asia Pacific,Japan,Office Supplies,Pens,639.2,93.92,2,0.15,Consumer
+ORD-0033,2024-11-03,North America,Canada,Technology,Monitor,454.75,52.69,5,0.15,Consumer
+ORD-0034,2024-09-28,Asia Pacific,India,Furniture,Desk,630,243.21,2,0,Consumer
+ORD-0035,2025-12-21,Europe,France,Furniture,Bookcase,1254.0,197.84,5,0.05,Home Office
+ORD-0036,2024-05-17,Asia Pacific,Japan,Office Supplies,Paper,325.5,-61.23,5,0.3,Consumer
+ORD-0037,2024-07-27,Europe,United Kingdom,Furniture,Bookcase,588.0,25.52,5,0.2,Corporate
+ORD-0038,2024-10-10,Latin America,Brazil,Furniture,Chair,364,117.55,1,0,Corporate
+ORD-0039,2025-12-23,Europe,France,Office Supplies,Binder,1990.25,560.31,5,0.05,Consumer
+ORD-0040,2025-08-19,Asia Pacific,Australia,Technology,Laptop,139.2,-0.07,3,0.2,Corporate
+ORD-0041,2024-02-10,Europe,France,Technology,Laptop,2011.5,130.39,5,0.1,Home Office
+ORD-0042,2025-02-20,Europe,United Kingdom,Office Supplies,Binder,790.2,159.83,2,0.1,Consumer
+ORD-0043,2024-12-06,Europe,France,Technology,Headphones,132.6,38.41,3,0.15,Home Office
+ORD-0044,2024-02-09,Europe,France,Furniture,Chair,199.5,10.04,3,0.3,Consumer
+ORD-0045,2024-07-16,Latin America,Mexico,Furniture,Desk,731.5,302.53,5,0.05,Corporate
+ORD-0046,2025-07-03,Asia Pacific,Japan,Furniture,Chair,1260.0,54.17,6,0.3,Consumer
+ORD-0047,2024-12-19,North America,Canada,Technology,Monitor,475,128.74,5,0,Home Office
+ORD-0048,2024-01-02,Asia Pacific,Australia,Furniture,Bookcase,223.2,34.07,4,0.1,Home Office
+ORD-0049,2025-09-30,Europe,France,Furniture,Bookcase,2660,462.22,7,0,Consumer
+ORD-0050,2025-12-14,North America,Canada,Office Supplies,Binder,871.5,64.92,5,0.3,Consumer
+ORD-0051,2025-09-22,Europe,United Kingdom,Furniture,Desk,2072.7,-357.81,7,0.3,Corporate
+ORD-0052,2025-09-13,Asia Pacific,Australia,Furniture,Desk,1235.0,213.55,5,0.05,Corporate
+ORD-0053,2024-06-22,Latin America,Brazil,Furniture,Desk,902.4,13.4,4,0.2,Home Office
+ORD-0054,2024-07-22,North America,United States,Technology,Laptop,554.4,65.43,4,0.3,Consumer
+ORD-0055,2025-08-12,Europe,Germany,Furniture,Bookcase,428.4,17.22,2,0.15,Home Office
+ORD-0056,2024-01-06,Latin America,Brazil,Furniture,Desk,764.75,163.56,7,0.05,Consumer
+ORD-0057,2024-05-04,Europe,France,Office Supplies,Paper,2600,975.63,8,0,Corporate
+ORD-0058,2025-05-01,North America,Canada,Furniture,Desk,1500.8,-35.95,7,0.2,Consumer
+ORD-0059,2024-03-20,North America,Canada,Office Supplies,Paper,907.2,87.64,8,0.3,Corporate
+ORD-0060,2025-12-11,North America,United States,Furniture,Bookcase,222.3,77.37,2,0.05,Consumer
+ORD-0061,2024-03-04,Asia Pacific,India,Furniture,Desk,1997.1,466.48,7,0.1,Corporate
+ORD-0062,2024-11-01,Asia Pacific,Japan,Office Supplies,Pens,255.85,5.17,7,0.15,Home Office
+ORD-0063,2025-02-02,Europe,France,Furniture,Bookcase,946.8,214.93,4,0.1,Home Office
+ORD-0064,2025-06-30,Latin America,Brazil,Office Supplies,Pens,267.75,1.82,3,0.15,Home Office
+ORD-0065,2024-09-23,Asia Pacific,Japan,Technology,Monitor,1835.4,667.47,7,0.05,Consumer
+ORD-0066,2025-03-07,Latin America,Mexico,Furniture,Chair,928.2,81.24,6,0.15,Corporate
+ORD-0067,2025-10-29,Asia Pacific,India,Office Supplies,Paper,138.6,23.86,1,0.1,Consumer
+ORD-0068,2024-04-27,Europe,United Kingdom,Technology,Laptop,296.4,80.47,3,0.05,Corporate
+ORD-0069,2024-04-27,North America,United States,Furniture,Desk,840.0,-41.08,3,0.2,Consumer
+ORD-0070,2025-08-29,Asia Pacific,Australia,Furniture,Bookcase,2415.7,683.5,7,0.15,Consumer
+ORD-0071,2025-08-02,Asia Pacific,India,Office Supplies,Pens,1214.5,-159.03,5,0.3,Home Office
+ORD-0072,2024-01-13,Latin America,Mexico,Office Supplies,Pens,1794,458.79,6,0,Consumer
+ORD-0073,2025-06-18,Latin America,Mexico,Furniture,Bookcase,660.8,18.27,8,0.3,Home Office
+ORD-0074,2024-09-08,Latin America,Brazil,Furniture,Desk,1680.7,166.82,7,0.3,Corporate
+ORD-0075,2024-11-28,Europe,Germany,Furniture,Desk,340.2,76.25,7,0.1,Consumer
+ORD-0076,2024-10-09,North America,United States,Furniture,Bookcase,1863.0,289.06,6,0.1,Consumer
+ORD-0077,2025-12-08,Asia Pacific,Japan,Technology,Headphones,1927.8,164.54,7,0.15,Home Office
+ORD-0078,2025-12-09,Latin America,Brazil,Furniture,Desk,190,72.87,1,0,Home Office
+ORD-0079,2024-12-26,North America,Canada,Furniture,Desk,2147.1,340.72,6,0.15,Corporate
+ORD-0080,2025-07-02,North America,United States,Technology,Laptop,193.2,15.27,2,0.3,Consumer
+ORD-0081,2025-01-04,Latin America,Brazil,Furniture,Desk,695,250.98,5,0,Consumer
+ORD-0082,2024-05-09,Europe,United Kingdom,Furniture,Desk,323,117.04,1,0,Consumer
+ORD-0083,2024-07-07,Asia Pacific,India,Office Supplies,Pens,1211.25,239.2,5,0.15,Corporate
+ORD-0084,2025-12-03,Asia Pacific,India,Technology,Laptop,458.15,68.4,7,0.15,Consumer
+ORD-0085,2025-09-12,North America,United States,Technology,Headphones,1300,286.87,4,0,Corporate
+ORD-0086,2025-09-27,Latin America,Brazil,Furniture,Bookcase,1036.0,205.11,5,0.2,Home Office
+ORD-0087,2024-09-02,Asia Pacific,India,Technology,Headphones,1360.8,492.37,4,0.1,Consumer
+ORD-0088,2024-10-25,Europe,Germany,Technology,Laptop,2332.4,334.37,7,0.15,Corporate
+ORD-0089,2024-09-27,North America,United States,Office Supplies,Pens,3128,1188.56,8,0,Consumer
+ORD-0090,2024-06-18,Europe,France,Office Supplies,Binder,302.4,110.4,3,0.1,Home Office
+ORD-0091,2025-02-16,North America,Canada,Furniture,Bookcase,666.4,163.68,2,0.15,Home Office
+ORD-0092,2024-11-26,Latin America,Mexico,Furniture,Chair,96.0,-2.02,2,0.2,Consumer
+ORD-0093,2024-06-28,Europe,France,Office Supplies,Binder,123.9,-4.05,1,0.3,Home Office
+ORD-0094,2025-05-18,Latin America,Brazil,Furniture,Desk,631.2,47.0,3,0.2,Corporate
+ORD-0095,2024-12-03,Latin America,Mexico,Furniture,Bookcase,390.6,-59.88,6,0.3,Corporate
+ORD-0096,2024-11-18,North America,Canada,Office Supplies,Pens,324.8,46.1,7,0.2,Consumer
+ORD-0097,2024-02-25,Latin America,Brazil,Office Supplies,Binder,221.9,3.62,1,0.3,Corporate
+ORD-0098,2024-05-14,Latin America,Mexico,Office Supplies,Pens,1152,426.11,8,0,Home Office
+ORD-0099,2025-12-27,Latin America,Brazil,Technology,Monitor,245.7,-31.52,1,0.3,Home Office
+ORD-0100,2024-04-26,Asia Pacific,Japan,Office Supplies,Paper,1085,165.27,7,0,Home Office
+ORD-0101,2025-05-09,Europe,France,Furniture,Chair,1604.0,336.78,5,0.2,Corporate
+ORD-0102,2024-05-19,Europe,Germany,Furniture,Desk,960.0,31.33,4,0.2,Corporate
+ORD-0103,2025-08-24,North America,Canada,Office Supplies,Paper,920,213.61,5,0,Corporate
+ORD-0104,2025-04-11,Latin America,Mexico,Furniture,Chair,2064.0,224.39,6,0.2,Home Office
+ORD-0105,2024-11-21,Europe,United Kingdom,Office Supplies,Pens,2906.05,846.63,7,0.05,Home Office
+ORD-0106,2025-08-27,Latin America,Mexico,Furniture,Chair,147.9,45.61,3,0.15,Corporate
+ORD-0107,2025-11-01,Asia Pacific,India,Office Supplies,Paper,3272,1330.9,8,0,Corporate
+ORD-0108,2025-11-21,North America,Canada,Furniture,Desk,396.9,-59.84,7,0.3,Home Office
+ORD-0109,2025-12-01,Latin America,Mexico,Office Supplies,Paper,60.0,13.47,1,0.2,Home Office
+ORD-0110,2025-03-30,Asia Pacific,India,Furniture,Bookcase,560.0,-89.42,2,0.3,Corporate
+ORD-0111,2025-03-17,Asia Pacific,India,Technology,Laptop,1140,390.41,6,0,Home Office
+ORD-0112,2025-01-26,Latin America,Brazil,Office Supplies,Pens,367.65,145.63,3,0.05,Home Office
+ORD-0113,2025-11-13,Europe,Germany,Technology,Monitor,952.0,16.5,8,0.3,Corporate
+ORD-0114,2025-03-10,Europe,United Kingdom,Technology,Monitor,2448.0,707.89,8,0.1,Corporate
+ORD-0115,2025-08-08,North America,Canada,Technology,Headphones,559.3,150.58,7,0.15,Corporate
+ORD-0116,2025-12-03,North America,United States,Technology,Headphones,277.2,55.51,7,0.1,Home Office
+ORD-0117,2025-10-13,Latin America,Brazil,Furniture,Bookcase,1440.0,259.75,4,0.2,Corporate
+ORD-0118,2025-03-27,Europe,Germany,Office Supplies,Binder,518.0,102.25,2,0.3,Corporate
+ORD-0119,2024-07-24,Europe,Germany,Technology,Headphones,1899.0,475.49,5,0.1,Corporate
+ORD-0120,2024-12-12,North America,United States,Technology,Monitor,811.75,72.61,5,0.15,Consumer
+ORD-0121,2025-02-08,Europe,Germany,Technology,Monitor,1271.2,354.2,7,0.2,Home Office
+ORD-0122,2025-08-21,Asia Pacific,Japan,Furniture,Bookcase,1776.6,-131.22,6,0.3,Corporate
+ORD-0123,2025-07-28,Asia Pacific,Japan,Office Supplies,Binder,176.8,23.74,4,0.15,Consumer
+ORD-0124,2024-04-29,Asia Pacific,India,Office Supplies,Paper,1086.4,-69.49,8,0.3,Consumer
+ORD-0125,2024-05-18,North America,Canada,Furniture,Desk,320,58.82,2,0,Corporate
+ORD-0126,2025-05-16,Latin America,Mexico,Office Supplies,Pens,956.25,304.08,3,0.15,Consumer
+ORD-0127,2024-04-11,North America,Canada,Technology,Headphones,1088.0,55.51,8,0.15,Home Office
+ORD-0128,2025-04-10,North America,United States,Technology,Headphones,863.1,57.1,7,0.1,Consumer
+ORD-0129,2024-07-29,Asia Pacific,India,Technology,Headphones,592.8,102.28,6,0.05,Consumer
+ORD-0130,2024-01-03,Europe,France,Technology,Laptop,2525.1,345.12,6,0.05,Consumer
+ORD-0131,2025-01-01,North America,United States,Technology,Headphones,74.2,11.71,2,0.3,Corporate
+ORD-0132,2025-06-22,Asia Pacific,India,Technology,Headphones,520,118.29,5,0,Consumer
+ORD-0133,2025-05-30,Latin America,Brazil,Furniture,Bookcase,1646.4,447.17,6,0.2,Consumer
+ORD-0134,2025-03-12,North America,United States,Furniture,Desk,285,55.81,1,0,Home Office
+ORD-0135,2024-05-09,Latin America,Mexico,Technology,Headphones,631.8,214.46,2,0.1,Home Office
+ORD-0136,2024-04-11,North America,United States,Furniture,Bookcase,1266.5,176.37,5,0.15,Home Office
+ORD-0137,2025-04-09,Europe,France,Furniture,Desk,1907.6,599.03,8,0.05,Home Office
+ORD-0138,2024-06-05,Asia Pacific,Australia,Furniture,Desk,2394.0,727.6,7,0.1,Consumer
+ORD-0139,2025-01-16,Asia Pacific,India,Technology,Headphones,151.3,13.64,2,0.15,Consumer
+ORD-0140,2025-03-09,North America,United States,Office Supplies,Pens,375.7,16.76,2,0.15,Home Office
+ORD-0141,2025-11-03,North America,Canada,Furniture,Chair,478.4,111.33,2,0.2,Consumer
+ORD-0142,2024-08-19,North America,Canada,Office Supplies,Binder,2580,945.39,6,0,Home Office
+ORD-0143,2024-11-12,Asia Pacific,Japan,Office Supplies,Pens,660,242.89,5,0,Consumer
+ORD-0144,2024-02-01,Europe,Germany,Technology,Headphones,784,178.52,7,0,Home Office
+ORD-0145,2024-11-15,Europe,United Kingdom,Furniture,Desk,1273.3,378.66,7,0.15,Home Office
+ORD-0146,2025-11-21,Asia Pacific,India,Technology,Monitor,1214.1,274.32,3,0.05,Corporate
+ORD-0147,2025-06-08,Latin America,Brazil,Furniture,Desk,1217.2,336.99,8,0.15,Corporate
+ORD-0148,2024-08-13,Asia Pacific,Japan,Furniture,Bookcase,2438.4,479.98,8,0.2,Consumer
+ORD-0149,2024-09-18,Asia Pacific,Japan,Technology,Monitor,2052.0,775.07,5,0.05,Consumer
+ORD-0150,2025-12-21,Asia Pacific,India,Furniture,Bookcase,704.9,212.17,7,0.05,Home Office
+ORD-0151,2025-04-15,North America,United States,Technology,Monitor,298.9,8.17,7,0.3,Home Office
+ORD-0152,2024-04-27,Latin America,Mexico,Office Supplies,Paper,1798.3,63.43,7,0.3,Corporate
+ORD-0153,2024-04-18,Europe,Germany,Office Supplies,Pens,1260.0,222.41,8,0.3,Home Office
+ORD-0154,2024-08-14,Latin America,Mexico,Office Supplies,Paper,336.6,30.2,2,0.15,Consumer
+ORD-0155,2025-10-22,Asia Pacific,India,Office Supplies,Paper,788.4,115.44,4,0.1,Consumer
+ORD-0156,2025-11-02,Europe,Germany,Furniture,Chair,1322.4,492.96,4,0.05,Home Office
+ORD-0157,2025-10-01,Latin America,Mexico,Furniture,Bookcase,1842.4,-112.91,8,0.3,Corporate
+ORD-0158,2024-10-08,Europe,United Kingdom,Furniture,Chair,452.2,58.83,2,0.15,Corporate
+ORD-0159,2024-10-20,Asia Pacific,India,Furniture,Bookcase,401.2,133.54,8,0.15,Consumer
+ORD-0160,2024-11-25,Latin America,Mexico,Furniture,Bookcase,282.2,34.68,1,0.15,Consumer
+ORD-0161,2025-10-23,Asia Pacific,India,Furniture,Chair,729.0,263.01,2,0.1,Consumer
+ORD-0162,2025-01-31,Latin America,Mexico,Furniture,Desk,621.0,51.49,3,0.1,Home Office
+ORD-0163,2025-11-25,Asia Pacific,Japan,Office Supplies,Pens,1248,526.22,6,0,Corporate
+ORD-0164,2024-12-24,Europe,France,Furniture,Bookcase,606.4,157.34,2,0.2,Home Office
+ORD-0165,2024-12-02,Latin America,Brazil,Technology,Headphones,586.8,154.52,2,0.1,Home Office
+ORD-0166,2024-11-12,Asia Pacific,India,Office Supplies,Paper,1260.0,385.14,7,0.2,Corporate
+ORD-0167,2024-04-13,Latin America,Brazil,Technology,Headphones,452.2,179.38,4,0.05,Corporate
+ORD-0168,2025-12-10,Europe,United Kingdom,Office Supplies,Paper,817.95,297.69,7,0.05,Home Office
+ORD-0169,2025-03-30,Latin America,Mexico,Technology,Headphones,2431.8,362.4,7,0.1,Corporate
+ORD-0170,2024-07-17,Europe,France,Office Supplies,Binder,1587.6,369.2,4,0.1,Home Office
+ORD-0171,2024-06-14,Latin America,Brazil,Furniture,Bookcase,1262.25,210.52,5,0.15,Consumer
+ORD-0172,2025-12-29,North America,United States,Technology,Monitor,2325.6,180.14,8,0.1,Consumer
+ORD-0173,2024-04-03,Europe,Germany,Furniture,Desk,736.0,0.63,8,0.2,Corporate
+ORD-0174,2025-01-30,Asia Pacific,India,Furniture,Desk,252.45,55.78,1,0.15,Consumer
+ORD-0175,2024-05-29,Asia Pacific,India,Furniture,Chair,520.8,36.76,2,0.3,Corporate
+ORD-0176,2024-01-06,Latin America,Brazil,Office Supplies,Paper,588.0,12.95,3,0.3,Corporate
+ORD-0177,2024-11-04,Europe,Germany,Technology,Laptop,3059,1112.16,7,0,Consumer
+ORD-0178,2025-05-26,Latin America,Brazil,Office Supplies,Binder,768,152.83,8,0,Home Office
+ORD-0179,2024-12-27,Europe,Germany,Office Supplies,Binder,699.3,271.59,3,0.1,Corporate
+ORD-0180,2025-06-22,Europe,United Kingdom,Office Supplies,Binder,358.4,102.9,2,0.2,Home Office
+ORD-0181,2025-01-17,Asia Pacific,Japan,Furniture,Bookcase,2920,975.09,8,0,Consumer
+ORD-0182,2024-04-16,North America,Canada,Technology,Laptop,2365.5,505.14,6,0.05,Consumer
+ORD-0183,2025-12-02,North America,Canada,Office Supplies,Binder,541.8,-76.72,6,0.3,Corporate
+ORD-0184,2024-02-07,Europe,France,Technology,Laptop,611.8,-116.31,2,0.3,Consumer
+ORD-0185,2025-07-10,Europe,France,Technology,Monitor,1636.2,419.11,6,0.1,Consumer
+ORD-0186,2024-05-07,Europe,France,Furniture,Desk,2250,788.45,6,0,Corporate
+ORD-0187,2025-01-11,Latin America,Mexico,Furniture,Chair,1675.8,339.36,6,0.05,Home Office
+ORD-0188,2024-11-24,Latin America,Brazil,Technology,Laptop,739.2,79.79,7,0.2,Corporate
+ORD-0189,2025-12-07,North America,Canada,Furniture,Desk,2604.8,397.77,8,0.2,Corporate
+ORD-0190,2024-02-28,Asia Pacific,India,Office Supplies,Binder,1257.6,263.52,6,0.2,Home Office
+ORD-0191,2025-11-25,Latin America,Mexico,Furniture,Chair,339,66.24,3,0,Consumer
+ORD-0192,2024-02-03,Asia Pacific,Australia,Technology,Laptop,1274.4,92.27,6,0.1,Home Office
+ORD-0193,2024-05-20,Latin America,Mexico,Furniture,Desk,2193.0,714.49,6,0.15,Corporate
+ORD-0194,2025-06-14,North America,Canada,Technology,Headphones,832,327.96,2,0,Consumer
+ORD-0195,2025-05-17,North America,United States,Furniture,Chair,2682.8,887.66,8,0.05,Consumer
+ORD-0196,2025-11-29,Asia Pacific,Japan,Furniture,Bookcase,560.7,-119.49,3,0.3,Corporate
+ORD-0197,2025-12-18,Asia Pacific,Australia,Office Supplies,Paper,540.0,81.87,5,0.1,Corporate
+ORD-0198,2024-01-27,Europe,France,Technology,Headphones,611.8,104.9,4,0.05,Home Office
+ORD-0199,2025-02-11,North America,Canada,Furniture,Bookcase,201.6,58.03,3,0.2,Corporate
+ORD-0200,2025-04-05,Latin America,Mexico,Office Supplies,Binder,383.8,83.75,2,0.05,Home Office
+ORD-0201,2024-02-26,North America,United States,Technology,Headphones,743.85,195.08,3,0.05,Consumer
+ORD-0202,2025-06-15,North America,Canada,Technology,Laptop,1088.1,341.37,3,0.1,Corporate
+ORD-0203,2025-06-30,Europe,Germany,Office Supplies,Binder,1710.0,556.47,5,0.05,Home Office
+ORD-0204,2025-09-11,Europe,France,Office Supplies,Binder,1074.45,240.51,3,0.05,Consumer
+ORD-0205,2025-10-28,Asia Pacific,India,Technology,Headphones,303.8,-10.0,1,0.3,Corporate
+ORD-0206,2025-12-02,Asia Pacific,Japan,Furniture,Desk,679.0,4.96,5,0.3,Corporate
+ORD-0207,2025-04-20,Asia Pacific,India,Office Supplies,Pens,251.75,72.96,1,0.05,Home Office
+ORD-0208,2024-05-13,Europe,France,Furniture,Bookcase,907.2,-184.83,6,0.3,Home Office
+ORD-0209,2024-09-10,Asia Pacific,India,Furniture,Chair,346.8,89.66,4,0.15,Consumer
+ORD-0210,2025-08-14,North America,Canada,Furniture,Chair,804.65,132.1,7,0.05,Consumer
+ORD-0211,2024-04-02,Latin America,Mexico,Office Supplies,Binder,1339.6,237.64,8,0.15,Corporate
+ORD-0212,2025-09-03,Europe,United Kingdom,Technology,Headphones,390,142.58,6,0,Corporate
+ORD-0213,2024-09-27,North America,Canada,Office Supplies,Pens,260,106.55,1,0,Corporate
+ORD-0214,2025-07-20,Asia Pacific,Japan,Furniture,Chair,261.6,62.65,1,0.2,Corporate
+ORD-0215,2024-05-11,Latin America,Brazil,Office Supplies,Pens,1552.0,129.37,5,0.2,Corporate
+ORD-0216,2025-02-15,North America,United States,Office Supplies,Paper,803.7,185.49,6,0.05,Consumer
+ORD-0217,2025-09-12,Europe,United Kingdom,Office Supplies,Paper,1555.5,298.11,6,0.15,Corporate
+ORD-0218,2025-08-30,North America,Canada,Technology,Headphones,2340.8,-8.14,7,0.2,Home Office
+ORD-0219,2025-11-20,Latin America,Brazil,Office Supplies,Pens,204.0,45.48,5,0.15,Home Office
+ORD-0220,2025-11-02,North America,United States,Office Supplies,Binder,225.6,48.04,1,0.2,Consumer
+ORD-0221,2025-08-09,Latin America,Brazil,Technology,Laptop,2580.2,889.06,7,0.05,Consumer
+ORD-0222,2025-02-24,Latin America,Mexico,Furniture,Bookcase,1669.15,338.84,7,0.05,Home Office
+ORD-0223,2025-11-09,Asia Pacific,Japan,Office Supplies,Binder,350.4,35.8,3,0.2,Corporate
+ORD-0224,2025-11-23,North America,Canada,Technology,Headphones,1376.0,148.12,8,0.2,Corporate
+ORD-0225,2024-10-31,Europe,France,Technology,Headphones,768.0,175.24,5,0.2,Consumer
+ORD-0226,2024-10-07,Latin America,Mexico,Furniture,Chair,2347.2,182.27,8,0.1,Home Office
+ORD-0227,2024-03-21,Latin America,Mexico,Furniture,Desk,1071.6,436.96,6,0.05,Home Office
+ORD-0228,2024-10-04,North America,Canada,Office Supplies,Paper,1086.8,173.45,8,0.05,Consumer
+ORD-0229,2024-08-26,Europe,Germany,Technology,Laptop,217.7,25.59,1,0.3,Corporate
+ORD-0230,2024-01-06,North America,United States,Office Supplies,Pens,3104,679.06,8,0,Home Office
+ORD-0231,2024-03-01,Latin America,Brazil,Furniture,Bookcase,734.4,215.73,4,0.1,Home Office
+ORD-0232,2024-06-29,Europe,Germany,Office Supplies,Pens,240.35,34.24,1,0.05,Corporate
+ORD-0233,2025-09-09,Europe,Germany,Office Supplies,Pens,220,79.31,5,0,Corporate
+ORD-0234,2024-07-16,Latin America,Brazil,Office Supplies,Pens,2264.8,618.87,8,0.05,Consumer
+ORD-0235,2024-12-11,Latin America,Mexico,Office Supplies,Binder,472.5,98.4,5,0.3,Home Office
+ORD-0236,2025-02-14,Europe,United Kingdom,Technology,Laptop,1802.85,427.64,7,0.15,Consumer
+ORD-0237,2024-08-29,Europe,France,Furniture,Desk,245.1,83.02,6,0.05,Corporate
+ORD-0238,2024-08-29,North America,United States,Office Supplies,Binder,336.6,90.56,1,0.1,Consumer
+ORD-0239,2025-12-21,Latin America,Mexico,Furniture,Bookcase,997.05,175.06,3,0.15,Consumer
+ORD-0240,2025-04-10,North America,Canada,Furniture,Desk,410.4,110.83,4,0.05,Home Office
+ORD-0241,2024-03-24,Latin America,Mexico,Office Supplies,Binder,1474.4,269.39,4,0.05,Home Office
+ORD-0242,2024-07-26,North America,United States,Technology,Laptop,640,114.65,2,0,Corporate
+ORD-0243,2025-06-06,Latin America,Mexico,Technology,Laptop,946.4,4.53,4,0.3,Corporate
+ORD-0244,2025-04-18,Europe,United Kingdom,Office Supplies,Pens,1951.6,649.03,7,0.15,Home Office
+ORD-0245,2024-03-15,Asia Pacific,India,Furniture,Desk,2105,809.65,5,0,Corporate
+ORD-0246,2025-02-22,Asia Pacific,India,Office Supplies,Paper,281,123.77,1,0,Home Office
+ORD-0247,2025-11-30,Latin America,Brazil,Furniture,Bookcase,1386.35,305.5,7,0.15,Corporate
+ORD-0248,2024-08-16,Asia Pacific,India,Technology,Laptop,588.0,23.26,7,0.2,Corporate
+ORD-0249,2024-09-10,Latin America,Mexico,Office Supplies,Pens,1310.4,4.9,7,0.2,Consumer
+ORD-0250,2024-01-17,North America,United States,Technology,Laptop,756,245.12,2,0,Consumer
+ORD-0251,2024-02-19,Asia Pacific,India,Office Supplies,Binder,294.1,34.04,1,0.15,Consumer
+ORD-0252,2024-02-27,Latin America,Brazil,Furniture,Bookcase,483.2,14.31,4,0.2,Corporate
+ORD-0253,2024-11-24,Europe,Germany,Office Supplies,Pens,1660.8,37.86,6,0.2,Consumer
+ORD-0254,2025-08-28,Europe,United Kingdom,Furniture,Chair,319.5,64.96,5,0.1,Home Office
+ORD-0255,2025-11-18,Latin America,Mexico,Office Supplies,Binder,1728,289.48,8,0,Corporate
+ORD-0256,2025-07-04,Latin America,Mexico,Furniture,Chair,626.4,205.21,3,0.1,Consumer
+ORD-0257,2025-03-02,North America,United States,Office Supplies,Pens,175.95,27.18,3,0.15,Consumer
+ORD-0258,2025-01-14,North America,United States,Technology,Headphones,336.0,-60.8,6,0.3,Home Office
+ORD-0259,2024-02-10,Europe,Germany,Technology,Laptop,1632.0,227.54,5,0.15,Home Office
+ORD-0260,2024-01-16,Europe,Germany,Furniture,Chair,702.0,49.06,4,0.1,Home Office
+ORD-0261,2024-07-28,Asia Pacific,Japan,Office Supplies,Paper,3009.6,692.78,8,0.05,Home Office
+ORD-0262,2024-11-11,North America,Canada,Furniture,Desk,1862.35,230.9,7,0.15,Home Office
+ORD-0263,2024-11-23,Latin America,Brazil,Furniture,Desk,392.0,-43.95,2,0.3,Corporate
+ORD-0264,2025-07-20,Latin America,Mexico,Technology,Monitor,319.2,66.18,4,0.3,Consumer
+ORD-0265,2025-05-26,Europe,United Kingdom,Furniture,Bookcase,1125.4,66.19,4,0.15,Home Office
+ORD-0266,2025-04-16,North America,United States,Furniture,Bookcase,2060.8,-211.61,8,0.3,Corporate
+ORD-0267,2024-03-01,Europe,United Kingdom,Technology,Laptop,2409.2,260.96,8,0.05,Consumer
+ORD-0268,2025-12-25,Asia Pacific,India,Technology,Laptop,2407.3,837.66,7,0.05,Consumer
+ORD-0269,2025-09-23,Latin America,Mexico,Furniture,Bookcase,292.8,18.29,1,0.2,Corporate
+ORD-0270,2024-10-08,Asia Pacific,Australia,Technology,Monitor,336,97.83,7,0,Consumer
+ORD-0271,2024-07-15,Latin America,Mexico,Technology,Monitor,616,249.68,2,0,Corporate
+ORD-0272,2025-12-14,Latin America,Brazil,Technology,Monitor,1402.5,215.32,6,0.15,Home Office
+ORD-0273,2025-07-19,Asia Pacific,Japan,Office Supplies,Paper,247,83.05,1,0,Home Office
+ORD-0274,2025-10-22,Asia Pacific,Japan,Office Supplies,Binder,885,173.81,3,0,Consumer
+ORD-0275,2024-02-17,Asia Pacific,India,Technology,Headphones,924.0,9.7,4,0.3,Corporate
+ORD-0276,2025-12-30,Asia Pacific,Japan,Technology,Laptop,876,239.93,6,0,Corporate
+ORD-0277,2025-07-07,Europe,France,Office Supplies,Pens,764.8,44.83,4,0.2,Home Office
+ORD-0278,2024-02-24,Europe,Germany,Office Supplies,Pens,673.6,-35.61,2,0.2,Consumer
+ORD-0279,2025-04-06,Asia Pacific,Japan,Furniture,Chair,346.5,61.51,7,0.1,Corporate
+ORD-0280,2024-03-28,Latin America,Mexico,Furniture,Chair,711.9,-49.02,3,0.3,Home Office
+ORD-0281,2025-10-11,Asia Pacific,India,Technology,Headphones,1111.5,218.2,5,0.05,Corporate
+ORD-0282,2025-03-31,North America,Canada,Furniture,Desk,84,14.04,2,0,Consumer
+ORD-0283,2025-06-08,Europe,France,Technology,Laptop,685.95,107.25,3,0.15,Consumer
+ORD-0284,2025-01-29,Asia Pacific,India,Furniture,Desk,553.6,10.15,2,0.2,Corporate
+ORD-0285,2025-01-24,Latin America,Brazil,Technology,Laptop,979.2,243.73,4,0.2,Corporate
+ORD-0286,2024-10-09,North America,Canada,Furniture,Desk,547.2,201.51,8,0.05,Corporate
+ORD-0287,2025-08-31,Asia Pacific,Australia,Furniture,Chair,1942.75,434.54,5,0.05,Corporate
+ORD-0288,2025-09-27,Asia Pacific,Japan,Technology,Monitor,1210,423.91,5,0,Corporate
+ORD-0289,2025-12-12,North America,United States,Furniture,Desk,550.8,103.45,3,0.1,Corporate
+ORD-0290,2025-05-17,Europe,United Kingdom,Furniture,Chair,2246.4,353.22,6,0.1,Corporate
+ORD-0291,2024-07-23,Latin America,Brazil,Furniture,Bookcase,617.4,48.28,7,0.1,Home Office
+ORD-0292,2024-10-25,Asia Pacific,Australia,Office Supplies,Paper,823.2,21.71,8,0.3,Corporate
+ORD-0293,2025-03-09,Latin America,Mexico,Technology,Laptop,802.75,171.03,5,0.05,Corporate
+ORD-0294,2025-12-09,Latin America,Mexico,Office Supplies,Binder,1674.4,-56.61,7,0.2,Consumer
+ORD-0295,2025-11-11,North America,Canada,Office Supplies,Paper,866,325.21,2,0,Home Office
+ORD-0296,2024-01-11,Asia Pacific,India,Office Supplies,Pens,2816.1,691.08,7,0.1,Consumer
+ORD-0297,2025-08-25,Europe,United Kingdom,Furniture,Bookcase,1412.7,113.51,6,0.15,Consumer
+ORD-0298,2024-03-28,North America,United States,Technology,Headphones,1528,496.92,8,0,Consumer
+ORD-0299,2025-05-09,North America,Canada,Furniture,Desk,2249.1,629.59,6,0.15,Consumer
+ORD-0300,2025-12-28,Latin America,Brazil,Office Supplies,Paper,532.8,153.87,8,0.1,Corporate
+ORD-0301,2025-07-19,Asia Pacific,India,Office Supplies,Pens,344.4,-2.36,3,0.3,Home Office
+ORD-0302,2025-10-17,Latin America,Mexico,Furniture,Desk,1230.8,354.27,4,0.15,Consumer
+ORD-0303,2024-07-29,Europe,France,Furniture,Bookcase,249.9,26.04,7,0.15,Consumer
+ORD-0304,2024-04-26,Asia Pacific,Japan,Office Supplies,Binder,556.2,179.76,3,0.1,Corporate
+ORD-0305,2024-12-22,North America,Canada,Office Supplies,Pens,1344.0,124.15,7,0.2,Home Office
+ORD-0306,2024-05-17,Europe,France,Office Supplies,Paper,1368.0,384.02,5,0.2,Consumer
+ORD-0307,2025-02-01,North America,Canada,Technology,Headphones,1066.5,364.5,3,0.1,Consumer
+ORD-0308,2025-10-22,Latin America,Brazil,Furniture,Bookcase,930.75,151.97,3,0.15,Consumer
+ORD-0309,2025-09-26,Latin America,Brazil,Furniture,Desk,572.85,88.88,3,0.05,Consumer
+ORD-0310,2025-05-21,Latin America,Mexico,Technology,Headphones,1111.8,194.07,4,0.15,Corporate
+ORD-0311,2024-02-01,Latin America,Brazil,Office Supplies,Pens,850.0,275.2,8,0.15,Consumer
+ORD-0312,2025-05-22,North America,United States,Technology,Headphones,2085.25,576.85,5,0.05,Consumer
+ORD-0313,2025-03-27,North America,United States,Office Supplies,Pens,2049.6,608.52,6,0.2,Consumer
+ORD-0314,2024-03-30,Europe,France,Furniture,Chair,147.9,34.0,1,0.15,Consumer
+ORD-0315,2024-06-18,Europe,United Kingdom,Office Supplies,Paper,1478.4,-84.12,6,0.3,Consumer
+ORD-0316,2024-06-21,Europe,France,Technology,Headphones,878.4,77.9,6,0.2,Corporate
+ORD-0317,2024-05-18,North America,Canada,Office Supplies,Paper,1548.0,10.54,5,0.2,Corporate
+ORD-0318,2024-09-10,Europe,United Kingdom,Office Supplies,Pens,324.9,63.81,3,0.05,Corporate
+ORD-0319,2024-03-18,Europe,United Kingdom,Office Supplies,Paper,882.0,47.18,5,0.3,Corporate
+ORD-0320,2024-01-03,North America,United States,Office Supplies,Binder,1473.9,349.94,6,0.15,Corporate
+ORD-0321,2025-05-21,North America,Canada,Technology,Monitor,1722.35,276.57,7,0.05,Corporate
+ORD-0322,2025-11-29,North America,United States,Office Supplies,Paper,691.2,11.67,3,0.2,Consumer
+ORD-0323,2025-03-14,Latin America,Brazil,Technology,Headphones,503.5,139.41,2,0.05,Consumer
+ORD-0324,2024-03-25,North America,Canada,Technology,Headphones,1875,641.01,5,0,Home Office
+ORD-0325,2024-08-27,Europe,France,Technology,Headphones,960.4,-93.02,7,0.3,Consumer
+ORD-0326,2024-08-19,Asia Pacific,Australia,Technology,Headphones,268.6,82.22,4,0.15,Corporate
+ORD-0327,2025-05-04,Asia Pacific,India,Technology,Laptop,1536,371.39,6,0,Corporate
+ORD-0328,2024-11-02,Asia Pacific,India,Office Supplies,Pens,400,135.89,2,0,Consumer
+ORD-0329,2024-12-25,Europe,United Kingdom,Technology,Laptop,297.6,74.68,1,0.2,Home Office
+ORD-0330,2024-05-23,Europe,Germany,Furniture,Bookcase,638.4,88.05,8,0.05,Home Office
+ORD-0331,2024-10-10,Latin America,Brazil,Furniture,Chair,2803.5,959.58,7,0.1,Home Office
+ORD-0332,2025-09-13,North America,United States,Office Supplies,Binder,135.8,17.14,1,0.3,Corporate
+ORD-0333,2024-09-03,North America,Canada,Office Supplies,Binder,278.35,83.28,1,0.05,Home Office
+ORD-0334,2025-08-05,Asia Pacific,Japan,Office Supplies,Pens,181.8,62.7,1,0.1,Home Office
+ORD-0335,2024-09-25,Europe,Germany,Furniture,Chair,680,292.22,2,0,Consumer
+ORD-0336,2025-03-01,Latin America,Mexico,Office Supplies,Binder,1414.0,-0.64,5,0.3,Corporate
+ORD-0337,2025-06-07,Asia Pacific,India,Office Supplies,Paper,221.4,63.23,3,0.1,Home Office
+ORD-0338,2024-09-01,North America,United States,Furniture,Chair,714.6,173.69,2,0.1,Consumer
+ORD-0339,2025-11-13,Latin America,Brazil,Technology,Laptop,2246.4,655.64,8,0.2,Consumer
+ORD-0340,2025-06-19,Europe,United Kingdom,Office Supplies,Binder,279.3,33.54,1,0.05,Corporate
+ORD-0341,2024-04-30,Europe,Germany,Furniture,Desk,921.9,-147.55,3,0.3,Corporate
+ORD-0342,2025-10-04,North America,United States,Office Supplies,Pens,727.2,46.45,2,0.1,Corporate
+ORD-0343,2024-09-18,North America,United States,Technology,Headphones,800.0,139.69,8,0.2,Home Office
+ORD-0344,2025-04-28,Asia Pacific,Japan,Technology,Monitor,46,17.33,1,0,Consumer
+ORD-0345,2024-11-23,Europe,France,Technology,Laptop,1356.6,464.84,7,0.05,Home Office
+ORD-0346,2024-02-17,North America,Canada,Technology,Laptop,146.3,24.44,1,0.05,Corporate
+ORD-0347,2025-01-12,North America,United States,Furniture,Desk,1938,606.55,6,0,Home Office
+ORD-0348,2025-05-20,North America,United States,Office Supplies,Binder,775.2,111.71,4,0.15,Home Office
+ORD-0349,2024-12-20,Europe,United Kingdom,Technology,Headphones,44.2,11.97,1,0.15,Consumer
+ORD-0350,2024-07-29,North America,United States,Technology,Monitor,2018.8,166.54,7,0.3,Corporate
+ORD-0351,2025-06-16,Asia Pacific,Japan,Technology,Headphones,310,53.82,5,0,Corporate
+ORD-0352,2025-10-14,Latin America,Mexico,Office Supplies,Paper,140.8,17.31,2,0.2,Home Office
+ORD-0353,2024-11-18,Asia Pacific,Japan,Furniture,Bookcase,538.65,182.41,3,0.05,Home Office
+ORD-0354,2024-07-26,North America,United States,Furniture,Bookcase,1144.8,416.7,8,0.1,Consumer
+ORD-0355,2024-05-03,Europe,United Kingdom,Technology,Monitor,708.9,171.63,3,0.15,Consumer
+ORD-0356,2025-12-03,Latin America,Mexico,Furniture,Bookcase,727.2,260.88,8,0.1,Home Office
+ORD-0357,2024-12-30,Asia Pacific,Japan,Technology,Headphones,490.2,96.31,6,0.05,Consumer
+ORD-0358,2025-07-23,North America,United States,Furniture,Chair,741,143.47,3,0,Corporate
+ORD-0359,2024-08-15,Asia Pacific,India,Technology,Laptop,142,28.53,2,0,Corporate
+ORD-0360,2024-03-17,North America,United States,Office Supplies,Paper,544.0,117.2,2,0.2,Consumer
+ORD-0361,2025-04-17,Latin America,Brazil,Technology,Laptop,183.6,68.79,2,0.1,Home Office
+ORD-0362,2025-03-12,Latin America,Brazil,Office Supplies,Pens,327.25,71.29,7,0.15,Consumer
+ORD-0363,2025-09-26,Europe,United Kingdom,Furniture,Chair,493.0,167.97,5,0.15,Home Office
+ORD-0364,2024-10-13,North America,Canada,Furniture,Chair,1596.0,462.25,7,0.2,Corporate
+ORD-0365,2024-01-20,Europe,France,Office Supplies,Binder,1260.0,-23.57,4,0.3,Corporate
+ORD-0366,2025-02-01,Latin America,Mexico,Office Supplies,Paper,2368.8,524.51,8,0.1,Consumer
+ORD-0367,2025-04-28,North America,Canada,Office Supplies,Binder,1752,640.74,4,0,Consumer
+ORD-0368,2024-02-27,Europe,Germany,Technology,Headphones,456.4,45.67,4,0.3,Corporate
+ORD-0369,2025-12-15,North America,Canada,Technology,Headphones,977.55,313.43,3,0.05,Consumer
+ORD-0370,2025-05-19,North America,Canada,Office Supplies,Paper,326.4,-0.41,3,0.2,Corporate
+ORD-0371,2025-06-23,Asia Pacific,Japan,Technology,Laptop,330.6,116.36,1,0.05,Corporate
+ORD-0372,2024-11-27,Europe,Germany,Technology,Laptop,546.0,-97.99,6,0.3,Consumer
+ORD-0373,2025-11-09,Europe,France,Technology,Headphones,1386,330.75,6,0,Consumer
+ORD-0374,2025-03-23,North America,Canada,Furniture,Bookcase,684.0,129.81,6,0.05,Corporate
+ORD-0375,2024-06-28,Europe,France,Office Supplies,Pens,2166.0,509.16,6,0.05,Home Office
+ORD-0376,2025-08-09,North America,Canada,Technology,Headphones,84.0,-16.16,3,0.3,Consumer
+ORD-0377,2024-04-16,Europe,France,Office Supplies,Paper,734.4,53.34,6,0.2,Corporate
+ORD-0378,2024-03-31,Asia Pacific,Australia,Technology,Headphones,675.0,119.36,6,0.1,Home Office
+ORD-0379,2024-03-10,North America,Canada,Furniture,Desk,132.3,40.45,1,0.1,Consumer
+ORD-0380,2024-06-19,Asia Pacific,Japan,Technology,Monitor,2469.25,505.77,7,0.15,Corporate
+ORD-0381,2025-08-14,North America,United States,Office Supplies,Paper,1995,425.7,7,0,Corporate
+ORD-0382,2024-04-17,Asia Pacific,India,Technology,Monitor,1015,377.24,5,0,Consumer
+ORD-0383,2025-09-20,Latin America,Mexico,Technology,Headphones,139.2,25.86,2,0.2,Consumer
+ORD-0384,2024-04-13,Latin America,Mexico,Office Supplies,Paper,628.8,159.45,3,0.2,Consumer
+ORD-0385,2024-04-08,Latin America,Brazil,Office Supplies,Pens,644.0,55.92,5,0.3,Home Office
+ORD-0386,2024-10-28,Latin America,Mexico,Technology,Laptop,36.9,9.09,1,0.1,Consumer
+ORD-0387,2025-04-29,Asia Pacific,India,Technology,Monitor,396.9,-81.15,3,0.3,Corporate
+ORD-0388,2024-07-08,Latin America,Mexico,Furniture,Desk,1840,527.64,5,0,Corporate
+ORD-0389,2024-08-19,Europe,France,Furniture,Bookcase,238.5,55.78,1,0.1,Consumer
+ORD-0390,2025-07-08,Europe,France,Office Supplies,Binder,764,265.0,2,0,Consumer
+ORD-0391,2025-05-01,Asia Pacific,Australia,Furniture,Chair,2189.6,-27.56,7,0.2,Corporate
+ORD-0392,2025-06-13,North America,United States,Technology,Laptop,279.3,-0.25,7,0.3,Corporate
+ORD-0393,2024-03-21,Europe,United Kingdom,Technology,Monitor,395.2,161.07,4,0.05,Consumer
+ORD-0394,2024-03-09,Europe,Germany,Office Supplies,Pens,1854.0,156.04,5,0.1,Home Office
+ORD-0395,2024-01-13,Latin America,Mexico,Office Supplies,Paper,1652.4,390.25,6,0.1,Corporate
+ORD-0396,2024-10-19,Europe,United Kingdom,Technology,Monitor,656,141.79,2,0,Corporate
+ORD-0397,2024-06-25,North America,Canada,Furniture,Desk,2246.4,303.51,8,0.2,Consumer
+ORD-0398,2025-05-01,Latin America,Mexico,Technology,Monitor,2475.9,766.78,7,0.1,Consumer
+ORD-0399,2025-12-02,North America,United States,Furniture,Chair,1309.5,134.63,5,0.1,Consumer
+ORD-0400,2025-09-11,North America,United States,Office Supplies,Paper,1274.4,186.01,8,0.1,Corporate
+ORD-0401,2025-06-11,Europe,Germany,Furniture,Chair,1478.4,6.83,8,0.2,Corporate
+ORD-0402,2024-07-24,Latin America,Brazil,Technology,Laptop,131.1,18.97,1,0.05,Consumer
+ORD-0403,2025-04-20,Latin America,Mexico,Technology,Headphones,592.2,57.36,6,0.3,Consumer
+ORD-0404,2025-04-30,Asia Pacific,Australia,Technology,Headphones,1754.4,342.97,6,0.15,Corporate
+ORD-0405,2024-01-29,North America,Canada,Technology,Laptop,1372.0,240.85,5,0.3,Consumer
+ORD-0406,2025-02-23,Europe,United Kingdom,Technology,Laptop,406.0,40.18,4,0.3,Home Office
+ORD-0407,2024-01-09,Asia Pacific,India,Furniture,Desk,268.8,-11.65,3,0.3,Home Office
+ORD-0408,2025-04-15,North America,Canada,Office Supplies,Paper,986.0,51.65,5,0.15,Corporate
+ORD-0409,2025-11-09,North America,Canada,Office Supplies,Binder,515.2,159.58,7,0.2,Home Office
+ORD-0410,2024-10-10,North America,Canada,Furniture,Desk,122.4,28.67,2,0.15,Corporate
+ORD-0411,2024-02-28,North America,Canada,Technology,Headphones,1034.4,230.04,3,0.2,Corporate
+ORD-0412,2024-09-22,Europe,France,Office Supplies,Pens,205.8,-43.88,1,0.3,Corporate
+ORD-0413,2025-12-03,Asia Pacific,Australia,Office Supplies,Binder,1479.6,223.57,4,0.1,Corporate
+ORD-0414,2024-07-04,North America,Canada,Office Supplies,Paper,1786.0,257.66,5,0.05,Corporate
+ORD-0415,2024-07-06,Europe,United Kingdom,Office Supplies,Pens,1141.0,-128.57,5,0.3,Home Office
+ORD-0416,2025-03-06,Asia Pacific,Japan,Technology,Monitor,2399.7,350.03,6,0.05,Corporate
+ORD-0417,2025-08-20,North America,United States,Furniture,Desk,113.9,5.37,2,0.15,Consumer
+ORD-0418,2024-06-03,Asia Pacific,India,Office Supplies,Paper,1075.2,169.44,7,0.2,Corporate
+ORD-0419,2024-07-03,Latin America,Brazil,Office Supplies,Pens,1527.6,227.18,8,0.05,Corporate
+ORD-0420,2024-06-21,Europe,United Kingdom,Furniture,Chair,271,99.71,1,0,Corporate
+ORD-0421,2025-05-03,Asia Pacific,Japan,Technology,Laptop,1269.1,52.54,7,0.3,Consumer
+ORD-0422,2025-06-27,Europe,Germany,Office Supplies,Paper,1224,272.89,6,0,Home Office
+ORD-0423,2024-11-15,Asia Pacific,India,Office Supplies,Paper,1501.0,216.31,4,0.05,Corporate
+ORD-0424,2025-04-11,North America,Canada,Technology,Monitor,384,63.54,2,0,Home Office
+ORD-0425,2025-02-17,Europe,Germany,Furniture,Chair,3052.8,995.46,8,0.1,Consumer
+ORD-0426,2025-01-10,Europe,United Kingdom,Technology,Headphones,238.4,59.39,1,0.2,Consumer
+ORD-0427,2024-02-19,Latin America,Brazil,Office Supplies,Binder,1436.0,422.59,5,0.2,Consumer
+ORD-0428,2025-07-14,Asia Pacific,Japan,Office Supplies,Pens,453.9,99.28,2,0.15,Home Office
+ORD-0429,2025-11-09,Europe,United Kingdom,Technology,Monitor,229.5,38.63,1,0.1,Home Office
+ORD-0430,2024-10-16,Europe,Germany,Furniture,Chair,652.8,52.79,2,0.2,Corporate
+ORD-0431,2025-01-01,Europe,United Kingdom,Office Supplies,Pens,1105.2,71.3,4,0.1,Corporate
+ORD-0432,2024-12-04,Europe,Germany,Technology,Laptop,2979.2,376.52,8,0.05,Consumer
+ORD-0433,2024-03-17,Asia Pacific,Australia,Technology,Headphones,653.6,114.31,8,0.05,Consumer
+ORD-0434,2024-02-21,North America,United States,Office Supplies,Paper,649.4,168.66,4,0.15,Consumer
+ORD-0435,2024-02-16,North America,United States,Furniture,Chair,2131.8,665.2,6,0.15,Home Office
+ORD-0436,2024-04-05,Europe,France,Furniture,Desk,1825.8,471.5,6,0.15,Consumer
+ORD-0437,2025-12-07,Asia Pacific,Japan,Furniture,Desk,1065.05,61.76,7,0.15,Home Office
+ORD-0438,2024-06-12,Europe,Germany,Technology,Monitor,863.1,163.26,3,0.3,Home Office
+ORD-0439,2025-01-02,Latin America,Brazil,Office Supplies,Binder,2675.2,805.59,8,0.05,Home Office
+ORD-0440,2024-03-05,Europe,France,Furniture,Bookcase,2000,635.59,8,0,Corporate
+ORD-0441,2025-12-05,Asia Pacific,Australia,Office Supplies,Binder,596.4,-4.88,4,0.3,Consumer
+ORD-0442,2025-10-18,Latin America,Mexico,Office Supplies,Paper,737.8,87.57,4,0.15,Home Office
+ORD-0443,2024-06-18,Asia Pacific,India,Technology,Monitor,672.0,-4.67,3,0.2,Corporate
+ORD-0444,2025-10-20,Europe,France,Furniture,Desk,1495,572.87,5,0,Consumer
+ORD-0445,2025-05-25,Asia Pacific,Japan,Furniture,Desk,1721.6,481.17,8,0.2,Consumer
+ORD-0446,2025-07-24,Latin America,Brazil,Office Supplies,Paper,246,80.27,1,0,Home Office
+ORD-0447,2024-12-15,North America,Canada,Office Supplies,Paper,1072.4,20.13,4,0.3,Consumer
+ORD-0448,2025-04-08,Latin America,Brazil,Furniture,Chair,2105.6,123.36,8,0.3,Home Office
+ORD-0449,2024-10-25,Europe,United Kingdom,Technology,Headphones,1965.6,132.5,6,0.1,Corporate
+ORD-0450,2025-02-23,Asia Pacific,India,Technology,Monitor,283.05,17.8,3,0.15,Home Office
+ORD-0451,2024-07-14,Europe,United Kingdom,Technology,Monitor,255.0,48.87,2,0.15,Consumer
+ORD-0452,2025-05-31,Latin America,Brazil,Technology,Monitor,465.8,56.15,2,0.15,Consumer
+ORD-0453,2024-06-30,Asia Pacific,Australia,Office Supplies,Binder,1607.2,-54.87,7,0.2,Consumer
+ORD-0454,2024-11-25,Europe,United Kingdom,Technology,Monitor,1700.3,-77.36,7,0.3,Corporate
+ORD-0455,2024-05-16,Europe,Germany,Furniture,Desk,1197.0,284.81,7,0.1,Home Office
+ORD-0456,2025-10-09,North America,United States,Office Supplies,Paper,1751.4,-326.9,6,0.3,Consumer
+ORD-0457,2025-10-27,North America,United States,Office Supplies,Binder,449.4,-92.71,6,0.3,Home Office
+ORD-0458,2025-08-07,North America,Canada,Office Supplies,Binder,588.6,134.65,2,0.1,Home Office
+ORD-0459,2024-05-28,North America,United States,Furniture,Bookcase,75.2,22.79,1,0.2,Consumer
+ORD-0460,2024-03-04,Europe,United Kingdom,Furniture,Desk,1050.3,320.73,3,0.1,Consumer
+ORD-0461,2025-07-29,Asia Pacific,India,Furniture,Bookcase,2840,538.43,8,0,Home Office
+ORD-0462,2025-01-25,Latin America,Mexico,Technology,Monitor,1330.0,258.22,5,0.3,Home Office
+ORD-0463,2025-09-27,North America,Canada,Office Supplies,Paper,420,157.33,1,0,Home Office
+ORD-0464,2024-06-30,North America,United States,Office Supplies,Paper,389.2,34.33,4,0.3,Consumer
+ORD-0465,2024-05-13,Asia Pacific,India,Furniture,Bookcase,154.7,24.21,1,0.15,Corporate
+ORD-0466,2024-11-26,Asia Pacific,Australia,Furniture,Chair,666.4,131.39,8,0.3,Home Office
+ORD-0467,2025-06-22,North America,United States,Furniture,Chair,2646,628.94,6,0,Home Office
+ORD-0468,2024-04-04,Asia Pacific,Japan,Office Supplies,Paper,810.9,132.5,3,0.15,Consumer
+ORD-0469,2025-09-25,North America,Canada,Furniture,Bookcase,815.4,58.81,6,0.1,Home Office
+ORD-0470,2025-09-20,Asia Pacific,Australia,Technology,Laptop,831.3,28.02,6,0.15,Consumer
+ORD-0471,2024-10-16,North America,United States,Furniture,Bookcase,290.7,47.17,2,0.15,Corporate
+ORD-0472,2025-06-10,Latin America,Brazil,Furniture,Chair,335.7,109.01,1,0.1,Consumer
+ORD-0473,2024-08-06,Asia Pacific,Australia,Office Supplies,Pens,727.7,161.74,2,0.05,Consumer
+ORD-0474,2024-06-06,Europe,Germany,Office Supplies,Pens,372.4,-39.4,7,0.3,Home Office
+ORD-0475,2024-09-14,North America,United States,Technology,Headphones,134,53.14,2,0,Consumer
+ORD-0476,2024-11-19,North America,United States,Furniture,Desk,2153.9,452.74,7,0.15,Home Office
+ORD-0477,2025-08-22,Asia Pacific,India,Office Supplies,Binder,285.6,-14.49,1,0.3,Consumer
+ORD-0478,2025-09-13,North America,United States,Office Supplies,Pens,795.6,127.5,2,0.1,Corporate
+ORD-0479,2024-05-19,Latin America,Mexico,Furniture,Bookcase,102.0,16.8,1,0.15,Corporate
+ORD-0480,2024-05-24,Europe,Germany,Furniture,Chair,1938,363.51,6,0,Consumer
+ORD-0481,2024-12-18,Latin America,Brazil,Office Supplies,Pens,264.6,36.9,2,0.1,Home Office
+ORD-0482,2024-07-17,Europe,Germany,Technology,Laptop,1011.75,159.3,3,0.05,Home Office
+ORD-0483,2025-11-18,Asia Pacific,India,Office Supplies,Pens,1797.6,328.85,8,0.3,Consumer
+ORD-0484,2025-11-02,Europe,Germany,Office Supplies,Paper,1598.4,553.29,8,0.1,Corporate
+ORD-0485,2025-11-06,Asia Pacific,Japan,Technology,Headphones,1377.0,326.42,6,0.15,Home Office
+ORD-0486,2024-11-16,Europe,Germany,Office Supplies,Paper,1398.6,465.28,6,0.1,Home Office
+ORD-0487,2025-05-06,Latin America,Mexico,Furniture,Desk,2205.9,418.21,6,0.05,Corporate
+ORD-0488,2024-10-14,North America,United States,Furniture,Bookcase,703.0,161.33,2,0.05,Consumer
+ORD-0489,2025-06-03,North America,United States,Office Supplies,Binder,109.2,-18.35,2,0.3,Home Office
+ORD-0490,2025-07-06,Latin America,Mexico,Office Supplies,Binder,1288,478.9,4,0,Consumer
+ORD-0491,2024-05-17,North America,Canada,Furniture,Bookcase,1328.0,-11.87,4,0.2,Home Office
+ORD-0492,2025-09-20,Asia Pacific,Australia,Furniture,Chair,216.0,13.82,6,0.2,Home Office
+ORD-0493,2025-11-06,Europe,Germany,Furniture,Bookcase,937.65,113.89,3,0.05,Home Office
+ORD-0494,2024-03-05,Latin America,Mexico,Furniture,Desk,407.55,108.84,1,0.05,Consumer
+ORD-0495,2025-04-25,Asia Pacific,Japan,Office Supplies,Paper,1424.0,252.09,4,0.2,Consumer
+ORD-0496,2025-08-06,North America,United States,Technology,Monitor,609.0,-20.52,5,0.3,Home Office
+ORD-0497,2024-08-16,Latin America,Mexico,Furniture,Desk,268.8,46.07,2,0.2,Corporate
+ORD-0498,2024-08-23,Latin America,Brazil,Furniture,Bookcase,88.8,13.1,1,0.2,Home Office
+ORD-0499,2024-05-01,North America,United States,Technology,Monitor,342.0,104.88,3,0.05,Corporate
+ORD-0500,2025-10-24,Asia Pacific,Japan,Furniture,Chair,999.6,144.37,8,0.15,Consumer
